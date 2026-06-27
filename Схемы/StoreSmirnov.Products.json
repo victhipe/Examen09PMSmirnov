@@ -1,0 +1,71 @@
+[{
+  "_id": {
+    "$oid": "6a3fa8afea8d9e68f4a9eab5"
+  },
+  "name": "Стакан от MUS",
+  "brand": "MU",
+  "category": "Место для канцелярии",
+  "cost": 399,
+  "imgSRC": "\\IMG\\mu.png"
+},
+{
+  "_id": {
+    "$oid": "6a3fa948ea8d9e68f4a9eab7"
+  },
+  "name": "Четыре места, место для канцелярии",
+  "brand": "Write Please!",
+  "category": "Место для канцелярии",
+  "cost": 1399,
+  "imgSRC": "\\IMG\\6ac5733e-b4ff-b93e-43a3-4bced5858537.jpg"
+},
+{
+  "_id": {
+    "$oid": "6a3fa9c4ea8d9e68f4a9eab9"
+  },
+  "name": "Карандаши 108 штук, карандашия",
+  "brand": "Карандашия",
+  "category": "Карандаши",
+  "cost": 1499,
+  "imgSRC": "\\IMG\\1521202051(9).jpg"
+},
+{
+  "_id": {
+    "$oid": "6a3faa0fea8d9e68f4a9eabb"
+  },
+  "name": "Черные карандаши",
+  "brand": "KON-I-NOOR",
+  "category": "Карандаши",
+  "cost": 599,
+  "imgSRC": "\\IMG\\5578ftq5earmfp33bd807oub4td5vm8n.jpg"
+},
+{
+  "_id": {
+    "$oid": "6a3faa7bea8d9e68f4a9eabd"
+  },
+  "name": "Ручки с кошками",
+  "brand": "LEX",
+  "category": "Стаканы для канцелярии",
+  "cost": 499,
+  "imgSRC": "\\IMG\\1.webp"
+},
+{
+  "_id": {
+    "$oid": "6a3faaebea8d9e68f4a9eabf"
+  },
+  "name": "Портфель XINTI серый",
+  "brand": "XINTI!",
+  "category": "Портфель",
+  "cost": 2399,
+  "imgSRC": "\\IMG\\33310.jpg"
+},
+{
+  "_id": {
+    "$oid": "6a3fcc79b038340a492bf89d"
+  },
+  "name": "Подставка органайзер",
+  "brand": "Brauberg",
+  "category": "Подставка",
+  "cost": 39999,
+  "imgSRC": "\\IMG\\cucsrj4qu8qef95c08ig.webp",
+  "__v": 0
+}]

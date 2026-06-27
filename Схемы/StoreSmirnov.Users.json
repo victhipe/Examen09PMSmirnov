@@ -1,0 +1,13 @@
+[{
+  "_id": {
+    "$oid": "6a3fb75cd53a8e7547625b06"
+  },
+  "email": "admin@ya.ru",
+  "login": "Admin",
+  "password": "AdminAdmin 2",
+  "fullname": "AdminAdmin Admin Admin",
+  "phone": 99999986,
+  "adres": "Улица",
+  "role": "admin",
+  "__v": 0
+}]
